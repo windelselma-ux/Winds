@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <linl rel="stylesheet"href="style.css">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; }
+
+        body {
+            background-color: #3C2A21;
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            margin: 0;
+            background-color: #4b3621 ; 
+            color: white;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bolder;
+        }
+      
+
+        nav a {
+            color: white;
+            margin: 10px;
+            margin-left: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        nav a:hover { color:#80755a; text-decoration: underline; }
+
+
+        section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        img {
+            width: 300px;
+            height: 35  0px;
+            margin: 0px;
+            border-radius: 15px;
+        }
+
+        .gallery-container{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px 20px;
+            
+        }
+
+        .photo-card {
+            padding: 10px 10px 20px 10px; /* Mas malapad ang space sa ilalim */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #D7C0AE;
+            transition: all 0.4s ease; /* Para smooth ang galaw */
+            cursor: pointer;
+            margin: 0;
+            max-width: 300px;
+            position: relative;
+            overflow: hidden;
+            flex-direction: column;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+        }
+            
+        .card-img{
+            width: 100%;
+            display: block;
+            object-fit: cover;
+           height: 250px;
+            max-width: 300px;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px) rotate(2deg); /* Aangat at tatagilid ng konti */
+            box-shadow: 0 15px 30px rgba(111, 78, 55, 0.3); /* Brownish glow shadow */
+            border-color: #6F4E37;}
+
+         .zoom-img {
+            margin: 0;
+            height: auto;
+            width: 200px;
+            transition: transform 0.3s;
+            cursor: pointer;
+  }
+
+        .zoom-img:active {
+            transform: scale(2);
+  }
+  
+         .caption { 
+            padding: 10px; 
+            text-align: left;
+        }
+
+        .caption h3 {
+            font-weight: bolder;
+            font-size: 25px;
+            margin-bottom: 8px;
+            color: black;
+        }
+
+        .caption p {
+            font-size: 15px;
+            font-weight: normal;
+            line-height: 1.4;
+            color: white;
+        }
+
+    </style>
+       
+</head>
+<body>
+    <header>
+        <h1>Gallery</h1>
+        <nav>
+            <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="diary.html">Diary</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="gallery-container"> <div class="photo-card">
+        <img src="hoho.jpg" class="zoom-img">
+
+        <div class="caption">
+            <h3>Freshman Year</h3>
+        <p style="text-align: center;">First photo of my freshman year.</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="yum.jpg" class="zoom-img">
+        <div class="caption">
+        <h3>Coffee Break</h3>
+        <p style="text-align: center;">Coffee time!</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="images/SHESH.jpg" class="zoom-img">
+        <div class="caption">
+        <h3>IT Week</h3>
+        <p style="text-align: center; font-size: smaller;" >This was my first time joining the IT Week singing competition, and it was worth it because I won. I got first place☺️</p>
+    </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="images/me.jpg"  class="zoom-img">
+        <div class="caption">
+        <h3 class="caption h3">The Main Character</h3>
+        <p style="text-align: center;">MEEEEEE!</p>
+        </div>
+    </div>
+
+    <div class="gallery-container"> <div class="photo-card">
+        <img src="images/yum.jpg" class="zoom-img">
+        <div class="caption">
+            <h3>After church</h3>
+        <p style="text-align: center;">Let's eat! 😋</p>
+    </div>
+    </div>
+
+    <div class="photo-card"> 
+        <img src="images/love.jpg"  class="zoom-img">
+        <div class="caption">
+            <h3>Hobby</h3>
+        <p style="text-align: center;">I really love to play guitar so much T_T </p>
+    </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="images/ahah.jpg"  class="zoom-img">
+        <div class="caption">
+            <h3>Bff's</h3>
+        <p style="text-align: center;">This was my birthday celeb. Celebrating with them make me so much happy :) </p>
+   </div>
+    </div>
+
+    <div class="photo-card"> 
+        <img src="images/cuties.jpg"  class="zoom-img">
+        <div class="caption">
+            <h3>DVBS</h3>
+        <p style="text-align: center;">With these little cuties 🥹</p>
+    </div>
+    </div>
+
+    <div class="photo-card"> 
+        <img src="images/benny.jpg"  class="zoom-img">
+        <div class="caption">
+            <h3></h3>
+        <p style="text-align: center;"></p>
+    </div>
+</div>
+    
+    <div class="photo-card"> 
+        <img src="images/arduino.jpg" class="zoom-img">
+        <div class="caption">
+            <h3>AppDev Project</h3>
+        <p style="text-align: center;">One of the unforgettable moments of 2nd sem.</p>
+    </div>
+</div>
+
+    <div class="photo-card"> 
+        <img src="images/film.jpg" class="zoom-img">
+        <div class="caption">
+            <h3>Lights, Camera, Action!</h3>
+        <p style="text-align: center;">Moments while filming our final exam in Philippine Literature.</p>
+    </div>
+</div>
+
+
+        </div>
+</body>
+</html>

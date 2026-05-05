@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html><head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; }
+
+        body {
+            background-image: linear-gradient(rgba(0.90,0.60,0.70, 0.70)),url(images/nikowl.jpg);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #3C2A21;
+            margin: 10;
+            backdrop-filter: blur(5px);
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+
+        header {
+            margin: 0;
+            background-color: #4b3621 ; 
+            color: white;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bolder;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color:#80755a; text-decoration: underline; }
+
+        section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .contact-container {
+            max-width: 700px;
+            background-color: #4b3621; 
+            border: 4px solid white; /* Bolder White Broadline */
+            border-radius: 15px;
+            padding: 40px;
+            width: 100%;
+            text-align: center;
+            align-items: center;
+            filter: drop-shadow(12px 12px 0px #3C2A21); /* Bold Black Shadow */
+
+        }
+        .contact-info p{
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: block;
+            margin-top: 15px;
+            color:white;
+            font-size: 20px;
+        }
+        .contact-text{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label {
+        font-weight: bold;
+        color: #cccccc; /* Light gray para sa label */
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .info {
+        color: white;
+        font-size: 1.2rem;
+        text-decoration: none; /* Tinatanggal ang underline sa link */
+        transition: 0.3s;
+    }
+        .info:hover {
+            color: #ff4b2b; /* Mag-iiba ang kulay pag tinapatan ng mouse */
+    }
+
+        .item{
+            
+        display: flex;
+        flex-direction: column; /* DITO ANG TRICK: Pagpapatungin ang ICON at TEXT */
+        align-items: center;    /* Igitna ang icon at text horizontal */
+        text-align: center;
+        border: 1px solid white;
+        padding: 20px;
+        width: 80%;
+        border-radius: 10px;
+        }
+
+        .mini-icon{
+            align-items: center;
+            width: 35px;
+            height: auto;
+            flex-direction: column;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: white;
+            font-size: 80px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+            border-bottom: 8px solid white;
+            display: inline-block;
+        }
+           
+    </style>
+
+    </head>
+    <body>
+        <header>
+            <h1>Contact</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="diary.html">Diary</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+                </nav>
+        </header>
+
+           <section>
+    <div class="contact-card">
+        <h2>Get in Touch</h2>
+        
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/itswindel.santiago" class="contact-item" target="_blank">0
+            <div class="contact-text">
+                <strong>Facebook</strong>
+                <p>Windel Santiago</p>
+            </div>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/_wwinds_/" class="contact-item" target="_blank">
+            <div class="contact-text">
+                <strong>Instagram</strong>
+                <p>_wwinds_
+</p>
+            </div>
+        </a>
+
+        <!-- Email -->
+        <a href="https://mail.google.com/mail/u/0/?hl=en#inbox" class="contact-item">
+            <div class="contact-text">
+                <strong>Email</strong>
+                <p>windelselma@gmail.com</p>
+            </div>
+        </a>
+
+        <!-- Phone (Made clickable for mobile) -->
+        <a href="tel:09992556" class="contact-item">
+            <div class="contact-text">
+                <strong>Phone</strong>
+                <p>0961034594</p>
+            </div>
+        </a>
+
+    </div>
+</section>

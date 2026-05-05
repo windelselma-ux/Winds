@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<body>
+<head>
+    <title>JavaScript onclick event Example</title>
+</head>
+<style>
+    body {
+        font-family: 'Times New Roman', Times, serif;
+    }    
+</style>
+
+<body style="text-align: center;">
+    <h1 style="text-align: center;">JavaScript onclick event Example</h1>
+    
+    <h3>1. Change Text</h3>
+
+    <p id="demo">JavaScript can change HTML content.</p>
+<button style="font-size: 15px;" type="button" onclick='document.getElementById("demo").innerHTML = 
+"Hello JavaScript!"'>Click Me!</button>
+
+<button style="font-size: 15px;" type="button" onclick='document.getElementById("demo").innerHTML = "AMAZING!"'>Change Text</button>
+
+<hr>
+
+<h3>2. Change BG color</h3>
+
+<button style="font-size: 15px;" onclick='document.body.style.backgroundColor = "pink"'>PINK</button>
+<button style="font-size: 15px;" onclick='document.body.style.backgroundColor= "green"'>GREEN</button>
+<button style="font-size: 15px;" onclick='document.body.style.backgroundColor= "orange"'>ORANGE</button>
+<button style="font-size: 15px;" onclick='document.body.style.backgroundColor= "red"'>RED</button>
+<button style="font-size: 15px;" onclick='document.body.style.backgroundColor= "white"'>RESET BG COLOR</button>
+
+<hr>
+
+<h3>3. Show Alert Message</h3 >
+
+    <button style="font-size: 15px;" id="alertBtn">Show Alert</button>
+
+    <script>
+        function showAlert() {
+            alert("Warning!");
+        }
+    document.getElementById("alertBtn").addEventListener("click", showAlert);
+    </script>
+
+    <hr>
+
+<h3>4. Turn light ON/OFF </h3>
+
+    <img id="logo" src="csta.jpg" width="150">
+    <br><br>    
+
+    <button style="font-size: 15px;" onclick="document.getElementById('logo').src='csta.jpg'">CSTA LOGO</button>
+    <button style="font-size: 15px;" onclick="document.getElementById('logo').src='f.png'">SIT LOGO</button>
+
+    <hr>
+
+<h3>5. Hide Text</h3>
+
+<p id="hideText">Click the buttons to hide this text.</p>
+
+<button onclick="hideText()">Hide Text</button>
+<button onclick="showText()">Show Text</button>
+
+<script>
+    function changeText() {
+document.getElementById("text").innerHTML = "The text has been changed!";
+}
+
+function resetText() {
+document.getElementById("text").innerHTML = "This text will change.";
+}
+
+function changeColor(color) {
+document.body.style.backgroundColor = color;
+}
+
+function resetColor() {
+document.body.style.backgroundColor = "white";
+}
+function showAlert() {
+alert("Warning!");
+}
+function changeLogo() {
+document.getElementById("logo").src = "logo2.png";
+}
+function resetLogo() {
+document.getElementById("logo").src = "logo1.png";
+}
+function hideText() {
+document.getElementById("hideText").style.display = "none";
+}
+function showText() {
+document.getElementById("hideText").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
